@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "packageName": "com.duanjuya.nativeapp",
-  "versionCode": 53,
-  "versionName": "0.16.32",
+  "versionCode": 54,
+  "versionName": "0.16.33",
   "minSdk": 23,
-  "tag": "kotlin-v0.16.32",
+  "tag": "kotlin-v0.16.33",
   "apk": {
-    "name": "duanjuya-tv-0.16.32-android6.apk",
-    "size": 3332600,
-    "sha256": "f9505842937ca93b6ecc57bf09fbaef17f63c4b3d4e80e56203ea90944fe81d4"
+    "name": "duanjuya-tv-0.16.33-android6.apk",
+    "size": 3332611,
+    "sha256": "38b4f2b4b909ee76f6b1ba688999695a19bf33e36b6a20f39a8c5db568f06fe4"
   },
-  "notes": "短剧吖 TV 版：修复反爬拦截页导致的「播放全集」无法加载，内置应用内自更新。"
+  "notes": "短剧吖 TV 版 0.16.33：内置应用内自更新，点检查更新即可下载安装。"
 }
