@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "packageName": "com.duanjuya.nativeapp",
+  "versionCode": 53,
+  "versionName": "0.16.32",
+  "minSdk": 23,
+  "tag": "kotlin-v0.16.32",
+  "apk": {
+    "name": "duanjuya-tv-0.16.32-android6.apk",
+    "size": 3332600,
+    "sha256": "f9505842937ca93b6ecc57bf09fbaef17f63c4b3d4e80e56203ea90944fe81d4"
+  },
+  "notes": "短剧吖 TV 版：修复反爬拦截页导致的「播放全集」无法加载，内置应用内自更新。"
+}
