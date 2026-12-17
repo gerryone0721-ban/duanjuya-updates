@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "packageName": "com.duanjuya.mobile",
-  "versionCode": 6,
-  "versionName": "1.0.5",
+  "versionCode": 7,
+  "versionName": "1.0.6",
   "minSdk": 23,
-  "tag": "kotlin-v0.16.32",
+  "tag": "kotlin-v0.16.33",
   "apk": {
-    "name": "duanjuya-mobile-1.0.5-android6.apk",
-    "size": 3341838,
-    "sha256": "6d4f60feb4ab4b379e20658edc9db580b09967eb9766ba6e8411bbdbe3ad4112"
+    "name": "duanjuya-mobile-1.0.6-android6.apk",
+    "size": 3341833,
+    "sha256": "afec3ea25f49f0359533d776bbe4552067b549ee35bde6270fc30382025d6b62"
   },
-  "notes": "短剧吖手机版：修复反爬拦截页导致的「播放全集」无法加载，内置应用内自更新。"
+  "notes": "短剧吖手机版 1.0.6：内置应用内自更新，点检查更新即可下载安装。"
 }
