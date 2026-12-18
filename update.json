@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "packageName": "com.duanjuya.nativeapp",
-  "versionCode": 54,
-  "versionName": "0.16.33",
+  "versionCode": 55,
+  "versionName": "0.16.34",
   "minSdk": 23,
-  "tag": "kotlin-v0.16.33",
+  "tag": "kotlin-v0.16.34",
   "apk": {
-    "name": "duanjuya-tv-0.16.33-android6.apk",
-    "size": 3332611,
-    "sha256": "38b4f2b4b909ee76f6b1ba688999695a19bf33e36b6a20f39a8c5db568f06fe4"
+    "name": "duanjuya-tv-0.16.34-android6.apk",
+    "size": 3335157,
+    "sha256": "e418e44747857bc4925941720a10948de0c03a29f99a61c1e8454c473a8ba7c0"
   },
-  "notes": "短剧吖 TV 版 0.16.33：内置应用内自更新，点检查更新即可下载安装。"
+  "notes": "短剧吖 TV 版 0.16.34：修复搜索失效、手机端搜索页布局与弹幕显示稳定性。"
 }
