@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "packageName": "com.duanjuya.mobile",
-  "versionCode": 7,
-  "versionName": "1.0.6",
+  "versionCode": 8,
+  "versionName": "1.0.7",
   "minSdk": 23,
-  "tag": "kotlin-v0.16.33",
+  "tag": "kotlin-v0.16.34",
   "apk": {
-    "name": "duanjuya-mobile-1.0.6-android6.apk",
-    "size": 3341833,
-    "sha256": "afec3ea25f49f0359533d776bbe4552067b549ee35bde6270fc30382025d6b62"
+    "name": "duanjuya-mobile-1.0.7-android6.apk",
+    "size": 3345094,
+    "sha256": "60a2ef9284a62ab88db9e6b16c543d8d985bec51f6f7bf778bef8aea7a9ded7f"
   },
-  "notes": "短剧吖手机版 1.0.6：内置应用内自更新，点检查更新即可下载安装。"
+  "notes": "短剧吖手机版 1.0.7：修复搜索失效、搜索页布局与弹幕显示稳定性。"
 }
