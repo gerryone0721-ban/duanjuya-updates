@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "packageName": "com.duanjuya.nativeapp",
-  "versionCode": 58,
-  "versionName": "0.16.37",
+  "versionCode": 59,
+  "versionName": "0.16.38",
   "minSdk": 23,
-  "tag": "kotlin-v0.16.37",
+  "tag": "kotlin-v0.16.38",
   "apk": {
-    "name": "duanjuya-tv-0.16.37-android6.apk",
-    "size": 3335218,
-    "sha256": "b3fa66c5faec8d9467010d09b0279d6c7d3fa3a29d1c167643a4a8e6abe1e8b6"
+    "name": "duanjuya-tv-0.16.38-android6.apk",
+    "size": 3335222,
+    "sha256": "8e99407896f3f4a2870811eda2dbfdef6b4505a690e9d28f2ce18146d6821a72"
   },
-  "notes": "短剧吖 TV 版 0.16.37：手机播放页直接显示紧凑控制按钮，中央点按播放/暂停。"
+  "notes": "短剧吖 TV 版 0.16.38：退出全屏按钮放大并移至左上角，播放中菜单自动隐藏、点屏唤出。"
 }
