@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "packageName": "com.duanjuya.nativeapp",
-  "versionCode": 56,
-  "versionName": "0.16.35",
+  "versionCode": 57,
+  "versionName": "0.16.36",
   "minSdk": 23,
-  "tag": "kotlin-v0.16.35",
+  "tag": "kotlin-v0.16.36",
   "apk": {
-    "name": "duanjuya-tv-0.16.35-android6.apk",
-    "size": 3335160,
-    "sha256": "d96f3effffb963589c81991fe30a3b2c68bcf4d43edadf06dc31fad3d1b34867"
+    "name": "duanjuya-tv-0.16.36-android6.apk",
+    "size": 3335194,
+    "sha256": "cfb7397384c1ccc7266a5165795dc1f362d2f1ae33231712e2cafb10414dca92"
   },
-  "notes": "短剧吖 TV 版 0.16.35：统一单击交互；手机端所有触屏选择一次点击即生效。"
+  "notes": "短剧吖 TV 版 0.16.36：随心看按钮单击生效，手机播放菜单压缩，画面中央点按播放/暂停。"
 }
