@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "packageName": "com.duanjuya.mobile",
-  "versionCode": 8,
-  "versionName": "1.0.7",
+  "versionCode": 9,
+  "versionName": "1.0.8",
   "minSdk": 23,
-  "tag": "kotlin-v0.16.34",
+  "tag": "kotlin-v0.16.35",
   "apk": {
-    "name": "duanjuya-mobile-1.0.7-android6.apk",
-    "size": 3345094,
-    "sha256": "60a2ef9284a62ab88db9e6b16c543d8d985bec51f6f7bf778bef8aea7a9ded7f"
+    "name": "duanjuya-mobile-1.0.8-android6.apk",
+    "size": 3345025,
+    "sha256": "647ef2f7a881e835e80df11a258799764a3ae722890cec5805dcfa0af015847a"
   },
-  "notes": "短剧吖手机版 1.0.7：修复搜索失效、搜索页布局与弹幕显示稳定性。"
+  "notes": "短剧吖手机版 1.0.8：按钮、选集、筛选、弹幕设置等全部改为单击生效，不再需要点两下。"
 }
