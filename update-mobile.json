@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "packageName": "com.duanjuya.mobile",
-  "versionCode": 9,
-  "versionName": "1.0.8",
+  "versionCode": 10,
+  "versionName": "1.0.9",
   "minSdk": 23,
-  "tag": "kotlin-v0.16.35",
+  "tag": "kotlin-v0.16.36",
   "apk": {
-    "name": "duanjuya-mobile-1.0.8-android6.apk",
-    "size": 3345025,
-    "sha256": "647ef2f7a881e835e80df11a258799764a3ae722890cec5805dcfa0af015847a"
+    "name": "duanjuya-mobile-1.0.9-android6.apk",
+    "size": 3345406,
+    "sha256": "50f2018479a79bd9f9c8c1cceedbb45271bb25d79a9ca6bf6afe321b725cd24b"
   },
-  "notes": "短剧吖手机版 1.0.8：按钮、选集、筛选、弹幕设置等全部改为单击生效，不再需要点两下。"
+  "notes": "短剧吖手机版 1.0.9：随心看按钮单击生效，播放菜单压缩，画面中央点按播放/暂停。"
 }
